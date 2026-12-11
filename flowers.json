@@ -1,8 +1,72 @@
 [
-  {"id": 1, "name": "Rose", "color": "Red", "price": 5.0, "supplier": "Green Garden Farm", "origin": "Netherlands"},
-  {"id": 2, "name": "Tulip", "color": "Yellow", "price": 3.5, "supplier": "Sunrise Farms", "origin": "Netherlands"},
-  {"id": 3, "name": "Lily", "color": "White", "price": 4.0, "supplier": "Pure Petals", "origin": "Turkey"},
-  {"id": 4, "name": "Sunflower", "color": "Yellow", "price": 2.5, "supplier": "Golden Fields", "origin": "Iraq"},
-  {"id": 5, "name": "Orchid", "color": "Purple", "price": 8.0, "supplier": "Royal Orchids", "origin": "Thailand"},
-  {"id": 6, "name": "Daisy", "color": "White", "price": 2.0, "supplier": "Meadow Farm", "origin": "Egypt"}
+  {
+    "id": 1, "name": "Rose", "category": "Romantic",
+    "colors": ["Red", "Pink", "White"], "price": 5.0,
+    "supplier": "Green Garden Farm", "origin": "Netherlands", "season": "Spring to Autumn",
+    "description": "The classic flower of love, popular for bouquets and gifts.",
+    "characteristics": ["Sweet, classic fragrance", "Long vase life", "Needs sunlight and regular water"]
+  },
+  {
+    "id": 2, "name": "Peony", "category": "Romantic",
+    "colors": ["Pink", "White", "Coral"], "price": 7.5,
+    "supplier": "Blossom Valley", "origin": "China", "season": "Late Spring",
+    "description": "Large, soft, ruffled blooms often used in wedding arrangements.",
+    "characteristics": ["Big layered petals", "Light, sweet scent", "Short but spectacular season"]
+  },
+  {
+    "id": 3, "name": "Tulip", "category": "Spring",
+    "colors": ["Yellow", "Red", "Purple"], "price": 3.5,
+    "supplier": "Sunrise Farms", "origin": "Netherlands", "season": "Spring",
+    "description": "A cup-shaped flower that signals the start of spring.",
+    "characteristics": ["Bright, bold colors", "Grows from bulbs", "Prefers cool weather"]
+  },
+  {
+    "id": 4, "name": "Daisy", "category": "Spring",
+    "colors": ["White", "Yellow"], "price": 2.0,
+    "supplier": "Meadow Farm", "origin": "Europe", "season": "Spring to Summer",
+    "description": "A simple, cheerful flower with white petals and a yellow center.",
+    "characteristics": ["Easy to grow", "Tolerates many climates", "Symbol of innocence"]
+  },
+  {
+    "id": 5, "name": "Sunflower", "category": "Spring",
+    "colors": ["Yellow"], "price": 2.5,
+    "supplier": "Golden Fields", "origin": "Iraq", "season": "Summer",
+    "description": "A tall flower whose head follows the sun across the sky.",
+    "characteristics": ["Can grow over 2 meters", "Loves full sun", "Edible seeds"]
+  },
+  {
+    "id": 6, "name": "Lily", "category": "Fragrant",
+    "colors": ["White", "Pink", "Orange"], "price": 4.0,
+    "supplier": "Pure Petals", "origin": "Turkey", "season": "Summer",
+    "description": "An elegant trumpet-shaped flower with a strong perfume.",
+    "characteristics": ["Strong fragrance", "Large, showy petals", "Lasts well when cut"]
+  },
+  {
+    "id": 7, "name": "Jasmine", "category": "Fragrant",
+    "colors": ["White"], "price": 3.0,
+    "supplier": "Night Garden", "origin": "Iraq", "season": "Summer",
+    "description": "A small white flower famous for its sweet evening scent.",
+    "characteristics": ["Sweet night fragrance", "Climbing plant", "Used in perfumes and tea"]
+  },
+  {
+    "id": 8, "name": "Lavender", "category": "Fragrant",
+    "colors": ["Purple"], "price": 3.5,
+    "supplier": "Provence Fields", "origin": "France", "season": "Summer",
+    "description": "A calming purple herb valued for its scent and oil.",
+    "characteristics": ["Calming aroma", "Attracts bees", "Drought tolerant"]
+  },
+  {
+    "id": 9, "name": "Orchid", "category": "Exotic",
+    "colors": ["Purple", "White", "Pink"], "price": 8.0,
+    "supplier": "Royal Orchids", "origin": "Thailand", "season": "All year (indoors)",
+    "description": "A refined tropical flower with long-lasting blooms.",
+    "characteristics": ["Blooms last for weeks", "Needs indirect light", "Prefers humid air"]
+  },
+  {
+    "id": 10, "name": "Hibiscus", "category": "Exotic",
+    "colors": ["Red", "Pink", "Yellow"], "price": 4.5,
+    "supplier": "Nile Gardens", "origin": "Egypt", "season": "Summer",
+    "description": "A big tropical flower, also used to make a popular red tea.",
+    "characteristics": ["Large trumpet blooms", "Loves heat and sun", "Petals used in tea"]
+  }
 ]
