@@ -1,0 +1,8 @@
+[
+  {"id": 1, "name": "Rose", "color": "Red", "price": 5.0, "supplier": "Green Garden Farm", "origin": "Netherlands"},
+  {"id": 2, "name": "Tulip", "color": "Yellow", "price": 3.5, "supplier": "Sunrise Farms", "origin": "Netherlands"},
+  {"id": 3, "name": "Lily", "color": "White", "price": 4.0, "supplier": "Pure Petals", "origin": "Turkey"},
+  {"id": 4, "name": "Sunflower", "color": "Yellow", "price": 2.5, "supplier": "Golden Fields", "origin": "Iraq"},
+  {"id": 5, "name": "Orchid", "color": "Purple", "price": 8.0, "supplier": "Royal Orchids", "origin": "Thailand"},
+  {"id": 6, "name": "Daisy", "color": "White", "price": 2.0, "supplier": "Meadow Farm", "origin": "Egypt"}
+]
